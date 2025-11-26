@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="ola.jpg" type="image/x-icon">
+    <title>Site Daora</title>
+
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="inicial1.html">Site Daora</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="inicial1.html">Inicial</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Área de Cadastros</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="cadastro.html">Cadastrar Cliente</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="listagem.html">Listar Clientes</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="cadastroproduto.html">Cadastrar Produto</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="listagem_produtos.html">Listar Produtos</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+                <a href="login.html" class="btn btn-outline-warning">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+
+
+        <div class="card mb-4">
+            <div class="card-body">
+                <h4 class="mb-0">Cadastro de Cliente</h4>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-body">
+
+                <label class="form-label">Nome</label>
+                <input type="text" class="form-control mb-3">
+
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control mb-3">
+
+                <label class="form-label">Senha</label>
+                <input type="password" class="form-control mb-3">
+
+                <label class="form-label">Grupo de Usuário</label>
+                <select class="form-select mb-4">
+                    <option selected>-- Selecione --</option>
+                    <option>Administrador</option>
+                    <option>Funcionário</option>
+                    <option>Cliente Comum</option>
+                </select>
+
+                <button class="btn btn-primary">Cadastrar</button>
+                <a href="index.html" class="btn btn-secondary">Voltar</a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
